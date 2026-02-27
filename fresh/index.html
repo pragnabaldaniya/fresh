@@ -1,0 +1,1403 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FreshCart: Homepage v1 - eCommerce HTML Template</title>
+  <!-- Freshcart-icon -->
+  <link rel="icon" href="images/logo.png" type="icon">
+  <!-- Bootstrap CSS -->
+  <link rel="stylesheet" href="css/bootstrap.min.css" type="text/css"/>
+  <!-- Remix Icon -->
+  <link rel="stylesheet" href="remix/fonts/remixicon.css" type="text/css"/>
+  <!-- Slick Slider CSS -->
+  <link rel="stylesheet" href="css/slick.css" type="text/css"/>
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css" type="text/css"/>
+</head>
+
+<body>
+
+  <!-- Top Header Section -->
+  <!-- ... (same content as before) -->
+  <section class="top-header py-3 bg-white">
+    <div class="container">
+      <div class="row align-items-center justify-content-between">
+        <!-- Logo and Search Bar -->
+        <div class="col-lg-8 col-md-12 d-flex align-items-center gap-3 mb-3 mb-lg-0">
+          <a href="#">
+            <img src="images/freshcart-logo.svg" alt="FreshCart Logo">
+          </a>
+
+          <!-- Search Form -->
+          <form class="flex-grow-1">
+            <div class="input-group">
+              <input type="search" class="form-control" placeholder="Search For Products">
+              <span class="input-group-text bg-white">
+                <i class="ri-search-line"></i>
+              </span>
+            </div>
+          </form>
+
+          <button class="btn btn-outline-secondary">
+            <i class="ri-map-pin-2-fill me-1"></i> Location
+          </button>
+        </div>
+
+        <div class="col-lg-4 col-md-12 d-flex justify-content-lg-end justify-content-between align-items-center gap-3">
+          <!-- Icons -->
+          <div class="d-flex align-items-center gap-3 fs-5 position-relative">
+            <!-- Wishlist -->
+            <a href="#" class="text-secondary position-relative">
+              <i class="ri-heart-line"></i>
+              <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-success">
+                5
+                <span class="visually-hidden">items in wishlist</span>
+              </span>
+            </a>
+
+            <!-- User -->
+            <a href="#" class="text-secondary">
+              <i class="ri-user-3-line"></i>
+            </a>
+
+            <!-- Shopping Bag -->
+            <a href="#" class="text-secondary position-relative">
+              <i class="ri-shopping-bag-3-line"></i>
+              <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-success">
+                1
+                <span class="visually-hidden">items in cart</span>
+              </span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Navigation -->
+  <header class="main-header py-3 shadow-sm">
+    <div class="container">
+      <nav class="navbar navbar-expand-lg navbar-light">
+        <div class="dropdown me-3 d-none d-lg-block">
+          <button class="btn btn-success px-6" type="button" id="dropdownMenuButton1" data-bs-toggle="dropdown"
+            aria-expanded="false">
+            <i class="ri-layout-grid-line me-1"></i> All Departments
+          </button>
+          <!-- Uncomment when needed
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#">Dairy, Bread & Eggs</a></li>
+          </ul>
+          -->
+        </div>
+
+        <ul class="navbar-nav align-items-center flex-wrap">
+          <li class="nav-item dropdown"><a class="nav-link dropdown-toggle text-dark" href="#">Home</a></li>
+          <li class="nav-item dropdown"><a class="nav-link dropdown-toggle text-dark" href="#">Shop</a></li>
+          <li class="nav-item dropdown"><a class="nav-link dropdown-toggle text-dark" href="#">Stores</a></li>
+          <li class="nav-item dropdown"><a class="nav-link dropdown-toggle text-dark" href="#">Mega Menu</a></li>
+          <li class="nav-item dropdown"><a class="nav-link dropdown-toggle text-dark" href="#">Pages</a></li>
+          <li class="nav-item dropdown"><a class="nav-link dropdown-toggle text-dark" href="#">Account</a></li>
+          <li class="nav-item"><a class="nav-link text-dark" href="#">Dashboard</a></li>
+          <li class="nav-item"><a class="nav-link text-dark" href="#">Docs</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Banner Section -->
+  <section class="container my-5">
+    <div class="hero-banner p-5 shadow-sm">
+      <div class="hero-content">
+        <span class="badge text-bg-warning">Free Shipping - orders over $100</span>
+        <h1 class="hero-title text-dark">SuperMarket For <br> Fresh Grocery</h1>
+        <p class="hero-subtitle text-dark">Introduced a new model for online grocery shopping <br> and convenient home
+          delivery.</p>
+        <a href="#" class="btn btn-dark">
+          <i class="ri-shopping-bag-3-line me-1"></i> Shop Now
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Categories Section -->
+  <section class="Featured-Categories py-4">
+    <div class="container">
+      <div class="row">
+        <div class="col-12 mb-4 d-flex justify-content-between align-items-center">
+          <h3 class="mb-0">Featured Categories</h3>
+          <!-- Custom Arrow Controls -->
+          <div>
+            <button id="prevArrow"
+              class="btn btn-outline-success rounded-circle d-inline-flex align-items-center justify-content-center me-2"
+              style="width: 40px; height: 40px;">
+              <i class="ri-arrow-left-s-line"></i>
+            </button>
+            <button id="nextArrow"
+              class="btn btn-outline-success rounded-circle d-inline-flex align-items-center justify-content-center"
+              style="width: 40px; height: 40px;">
+              <i class="ri-arrow-right-s-line"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="category-slider">
+        <!-- Category Items -->
+        <div class="item mx-2">
+          <div class="card card-product mb-lg-4">
+            <div class="card-body text-center py-8">
+              <img src="images/p-1.jpg" alt="Tea, Coffee & Drinks" class="mb-3" />
+              <div class="text-truncate">Tea, Coffee & Drinks</div>
+            </div>
+          </div>
+        </div>
+        <div class="item mx-2">
+          <div class="card card-product mb-lg-4">
+            <div class="card-body text-center py-8">
+              <img src="images/p-2.jpg" alt="Atta, Rice & Dal" class="mb-3" />
+              <div class="text-truncate">Atta, Rice & Dal</div>
+            </div>
+          </div>
+        </div>
+        <div class="item mx-2">
+          <div class="card card-product mb-lg-4">
+            <div class="card-body text-center py-8">
+              <img src="images/p-3.jpg" alt="Baby Care" class="mb-3" />
+              <div class="text-truncate">Baby Care</div>
+            </div>
+          </div>
+        </div>
+        <div class="item mx-2">
+          <div class="card card-product mb-lg-4">
+            <div class="card-body text-center py-8">
+              <img src="images/p-4.jpg" alt="Chicken, Meat & Fish" class="mb-3" />
+              <div class="text-truncate">Chicken, Meat & Fish</div>
+            </div>
+          </div>
+        </div>
+        <div class="item mx-2">
+          <div class="card card-product mb-lg-4">
+            <div class="card-body text-center py-8">
+              <img src="images/p-5.jpg" alt="Cleaning Essentials" class="mb-3" />
+              <div class="text-truncate">Cleaning Essentials</div>
+            </div>
+          </div>
+        </div>
+        <div class="item mx-2">
+          <div class="card card-product mb-lg-4">
+            <div class="card-body text-center py-8">
+              <img src="images/p-6.jpg" alt="Pet Care" class="mb-3" />
+              <div class="text-truncate">Pet Care</div>
+            </div>
+          </div>
+        </div>
+        <div class="item mx-2">
+          <div class="card card-product mb-lg-4">
+            <div class="card-body text-center py-8">
+              <img src="images/p-7.jpg" alt="Dairy, Bread & Eggs" class="mb-3" />
+              <div class="text-truncate">Dairy, Bread & Eggs</div>
+            </div>
+          </div>
+        </div>
+        <div class="item mx-2">
+          <div class="card card-product mb-lg-4">
+            <div class="card-body text-center py-8">
+              <img src="images/p-8.jpg" alt="Snacks & Munchies" class="mb-3" />
+              <div class="text-truncate">Snacks & Munchies</div>
+            </div>
+          </div>
+        </div>
+        <div class="item mx-2">
+          <div class="card card-product mb-lg-4">
+            <div class="card-body text-center py-8">
+              <img src="images/p-9.jpg" alt="Bakery & Biscuits" class="mb-3" />
+              <div class="text-truncate">Bakery & Biscuits</div>
+            </div>
+          </div>
+        </div>
+        <div class="item mx-2">
+          <div class="card card-product mb-lg-4">
+            <div class="card-body text-center py-8">
+              <img src="images/p-10.jpg" alt="Instant Foods" class="mb-3" />
+              <div class="text-truncate">Instant Foods</div>
+            </div>
+          </div>
+        </div>
+      </div>
+  </section>
+
+  <section class="offer py-4">
+    <div class="container">
+      <div class="row">
+        <div class="col-12 col-md-6 mb-3 mb-lg-0">
+          <div>
+            <div class="py-10 px-8 rounded"
+              style="background: url(./images/grocery-banner.png) no-repeat; background-size: cover; background-position: center">
+              <div>
+                <h3 class="fw-bold mb-1">Fruits & Vegetables</h3>
+                <p class="mb-4 fw-bold"> Get Upto <span class="fw-bold">30%</span> Off </p>
+                <a href="#!" class="btn btn-dark">Shop Now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 mb-3 mb-lg-0">
+          <div>
+            <div class="py-10 px-8 rounded"
+              style="background: url(./images/grocery-banner-2.jpg) no-repeat; background-size: cover; background-position: center">
+              <div>
+                <h3 class="fw-bold mb-1">Freshly Baked Buns</h3>
+                <p class="mb-4 fw-bold"> Get Upto <span class="fw-bold">30%</span> Off </p>
+                <a href="#!" class="btn btn-dark">Shop Now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="container py-5">
+    <div class="container">
+      <div class="row">
+        <div class="col-12 mb-6">
+          <h3 class="mb-0">Popular Products</h3>
+          <div class="row g-4 row-cols-lg-5 row-cols-2 row-cols-md-3">
+            <div class="col">
+              <div class="card card-product">
+                <div class="card-body">
+                  <div class="text-center position-relative">
+                    <div class="position-absolute top-0 start-0">
+                      <span class="badge bg-danger">Sale</span>
+                    </div>
+                    <a href="#!"><img src="images/product-img-1.jpg" alt="Grocery Ecommerce Template"
+                        class="mb-3 img-fluid"></a>
+                    <div class="card-product-action">
+                      <a href="#!" class="btn-action" data-bs-toggle="modal" data-bs-target="#quickViewModal">
+                        <i class="ri-eye-line"></i>
+                      </a>
+                      <a href="#!" class="btn-action" data-bs-toggle="tooltip" data-bs-html="true" aria-label="Wishlist"
+                        data-bs-original-title="Wishlist">
+                        <i class="ri-heart-line"></i>
+                      </a>
+                      <a href="#!" class="btn-action" data-bs-toggle="tooltip" data-bs-html="true" aria-label="Compare"
+                        data-bs-original-title="Compare">
+                        <i class="ri-arrow-left-right-line"></i>
+                      </a>
+                    </div>
+                  </div>
+                  <div class="text-small mb-1">
+                    <a href="#!" class="text-decoration-none text-muted">
+                      <p class="fw-bold text-body-tertiary">Snack & Munchies</p>
+                    </a>
+                  </div>
+                  <h6 class="text-dark fw-bold">Haldiram's Sev Bhujia</h6>
+                  <div>
+                    <p class="text-warning">
+                      <i class="ri-star-fill"></i>
+                      <i class="ri-star-fill"></i>
+                      <i class="ri-star-fill"></i>
+                      <i class="ri-star-fill"></i>
+                      <i class="ri-star-half-fill"></i>
+                      <span class="text-muted small">4.5(149)</span>
+                    </p>
+                  </div>
+                  <div class="d-flex justify-content-between align-items-center mt-3">
+                    <div>
+                      <span class="text-dark">$18</span>
+                      <span class="text-decoration-line-through text-muted">$24</span>
+                    </div>
+                    <div>
+                      <a href="#!" class="btn btn-success btn-sm"><i class="ri-add-line"></i> Add</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col">
+              <div class="card card-product">
+                <div class="card-body">
+                  <div class="text-center position-relative">
+                    <div class="position-absolute top-0 start-0">
+                      <span class="badge bg-success">14%</span>
+                    </div>
+                    <a href="#!"><img src="images/product-img-2.jpg" alt="Grocery Ecommerce Template"
+                        class="mb-3 img-fluid"></a>
+                    <div class="card-product-action">
+                      <a href="#!" class="btn-action" data-bs-toggle="modal" data-bs-target="#quickViewModal">
+                        <i class="ri-eye-line"></i>
+                      </a>
+                      <a href="#!" class="btn-action" data-bs-toggle="tooltip" data-bs-html="true" aria-label="Wishlist"
+                        data-bs-original-title="Wishlist">
+                        <i class="ri-heart-line"></i>
+                      </a>
+                      <a href="#!" class="btn-action" data-bs-toggle="tooltip" data-bs-html="true" aria-label="Compare"
+                        data-bs-original-title="Compare">
+                        <i class="ri-arrow-left-right-line"></i>
+                      </a>
+                    </div>
+                  </div>
+                  <div class="text-small mb-1">
+                    <a href="#!" class="text-decoration-none text-muted">
+                      <p class="fw-bold text-body-tertiary">Bakery & Biscuits</p>
+                    </a>
+                  </div>
+                  <h6 class="text-dark fw-bold">Nutrichoice Digestive</h6>
+                  <div>
+                    <p class="text-warning">
+                      <i class="ri-star-fill"></i>
+                      <i class="ri-star-fill"></i>
+                      <i class="ri-star-fill"></i>
+                      <i class="ri-star-fill"></i>
+                      <i class="ri-star-half-fill"></i>
+                      <span class="text-muted small">4.5(25)</span>
+                    </p>
+                  </div>
+                  <div class="d-flex justify-content-between align-items-center mt-3">
+                    <div>
+                      <span class="text-dark">$24</span>
+                    </div>
+                    <div>
+                      <a href="#!" class="btn btn-success btn-sm"><i class="ri-add-line"></i> Add</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col">
+              <div class="card card-product">
+                <div class="card-body">
+                  <div class="text-center position-relative">
+                    <a href="#!"><img src="images/product-img-3.jpg" alt="Grocery Ecommerce Template"
+                        class="mb-3 img-fluid"></a>
+                    <div class="card-product-action">
+                      <a href="#!" class="btn-action" data-bs-toggle="modal" data-bs-target="#quickViewModal">
+                        <i class="ri-eye-line"></i>
+                      </a>
+                      <a href="#!" class="btn-action" data-bs-toggle="tooltip" data-bs-html="true" aria-label="Wishlist"
+                        data-bs-original-title="Wishlist">
+                        <i class="ri-heart-line"></i>
+                      </a>
+                      <a href="#!" class="btn-action" data-bs-toggle="tooltip" data-bs-html="true" aria-label="Compare"
+                        data-bs-original-title="Compare">
+                        <i class="ri-arrow-left-right-line"></i>
+                      </a>
+                    </div>
+                  </div>
+                  <div class="text-small mb-1">
+                    <a href="#!" class="text-decoration-none text-muted">
+                      <p class="fw-bold text-body-tertiary">Bakery & Biscuits</p>
+                    </a>
+                  </div>
+                  <h6 class="text-dark fw-bold">5 Star Chocolate</h6>
+                  <div>
+                    <p class="text-warning">
+                      <i class="ri-star-fill"></i>
+                      <i class="ri-star-fill"></i>
+                      <i class="ri-star-fill"></i>
+                      <i class="ri-star-fill"></i>
+                      <i class="ri-star-fill"></i>
+                      <span class="text-muted small">5(469)</span>
+                    </p>
+                  </div>
+                  <div class="d-flex justify-content-between align-items-center mt-3">
+                    <div>
+                      <span class="text-dark">$32</span>
+                      <span class="text-decoration-line-through text-muted">$35</span>
+                    </div>
+                    <div>
+                      <a href="#!" class="btn btn-success btn-sm"><i class="ri-add-line"></i> Add</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col">
+              <div class="card card-product">
+                <div class="card-body">
+                  <div class="text-center position-relative">
+                    <div class="position-absolute top-0 start-0">
+                      <span class="badge bg-danger">Hot</span>
+                    </div>
+                    <a href="#!"><img src="images/product-img-4.jpg" alt="Grocery Ecommerce Template"
+                        class="mb-3 img-fluid"></a>
+                    <div class="card-product-action">
+                      <a href="#!" class="btn-action" data-bs-toggle="modal" data-bs-target="#quickViewModal">
+                        <i class="ri-eye-line"></i>
+                      </a>
+                      <a href="#!" class="btn-action" data-bs-toggle="tooltip" data-bs-html="true" aria-label="Wishlist"
+                        data-bs-original-title="Wishlist">
+                        <i class="ri-heart-line"></i>
+                      </a>
+                      <a href="#!" class="btn-action" data-bs-toggle="tooltip" data-bs-html="true" aria-label="Compare"
+                        data-bs-original-title="Compare">
+                        <i class="ri-arrow-left-right-line"></i>
+                      </a>
+                    </div>
+                  </div>
+                  <div class="text-small mb-1">
+                    <a href="#!" class="text-decoration-none text-muted">
+                      <p class="fw-bold text-body-tertiary">Snack & Munchies</p>
+                    </a>
+                  </div>
+                  <h6 class="text-dark fw-bold"> Onion Flavour Potato</h6>
+                  <div>
+                    <p class="text-warning">
+                      <i class="ri-star-fill"></i>
+                      <i class="ri-star-fill"></i>
+                      <i class="ri-star-fill"></i>
+                      <i class="ri-star-half-fill"></i>
+                      <i class="ri-star-line"></i>
+                      <span class="text-muted small">3.5(149)</span>
+                    </p>
+                  </div>
+                  <div class="d-flex justify-content-between align-items-center mt-3">
+                    <div>
+                      <span class="text-dark">$3</span>
+                      <span class="text-decoration-line-through text-muted">$5</span>
+                    </div>
+                    <div>
+                      <a href="#!" class="btn btn-success btn-sm"><i class="ri-add-line"></i> Add</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col">
+              <div class="card card-product">
+                <div class="card-body">
+                  <div class="text-center position-relative">
+                    <a href="#!"><img src="images/product-img-5.jpg" alt="Grocery Ecommerce Template"
+                        class="mb-3 img-fluid"></a>
+                    <div class="card-product-action">
+                      <a href="#!" class="btn-action" data-bs-toggle="modal" data-bs-target="#quickViewModal">
+                        <i class="ri-eye-line"></i>
+                      </a>
+                      <a href="#!" class="btn-action" data-bs-toggle="tooltip" data-bs-html="true" aria-label="Wishlist"
+                        data-bs-original-title="Wishlist">
+                        <i class="ri-heart-line"></i>
+                      </a>
+                      <a href="#!" class="btn-action" data-bs-toggle="tooltip" data-bs-html="true" aria-label="Compare"
+                        data-bs-original-title="Compare">
+                        <i class="ri-arrow-left-right-line"></i>
+                      </a>
+                    </div>
+                  </div>
+                  <div class="text-small mb-1">
+                    <a href="#!" class="text-decoration-none text-muted">
+                      <p class="fw-bold text-body-tertiary">Instant Food</p>
+                    </a>
+                  </div>
+                  <h6 class="text-dark fw-bold">Salted Popcorn</h6>
+                  <div>
+                    <p class="text-warning">
+                      <i class="ri-star-fill"></i>
+                      <i class="ri-star-fill"></i>
+                      <i class="ri-star-fill"></i>
+                      <i class="ri-star-fill"></i>
+                      <i class="ri-star-half-fill"></i>
+                      <span class="text-muted small">4.5(39)</span>
+                    </p>
+                  </div>
+                  <div class="d-flex justify-content-between align-items-center mt-3">
+                    <div>
+                      <span class="text-dark">$13</span>
+                      <span class="text-decoration-line-through text-muted">$18</span>
+                    </div>
+                    <div>
+                      <a href="#!" class="btn btn-success btn-sm"><i class="ri-add-line"></i> Add</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col">
+              <div class="card card-product">
+                <div class="card-body">
+                  <div class="text-center position-relative">
+                    <div class="position-absolute top-0 start-0">
+                      <span class="badge bg-danger">Sale</span>
+                    </div>
+                    <a href="#!"><img src="images/product-img-6 (1).jpg" alt="Grocery Ecommerce Template"
+                        class="mb-3 img-fluid"></a>
+                    <div class="card-product-action">
+                      <a href="#!" class="btn-action" data-bs-toggle="modal" data-bs-target="#quickViewModal">
+                        <i class="ri-eye-line"></i>
+                      </a>
+                      <a href="#!" class="btn-action" data-bs-toggle="tooltip" data-bs-html="true" aria-label="Wishlist"
+                        data-bs-original-title="Wishlist">
+                        <i class="ri-heart-line"></i>
+                      </a>
+                      <a href="#!" class="btn-action" data-bs-toggle="tooltip" data-bs-html="true" aria-label="Compare"
+                        data-bs-original-title="Compare">
+                        <i class="ri-arrow-left-right-line"></i>
+                      </a>
+                    </div>
+                  </div>
+                  <div class="text-small mb-1">
+                    <a href="#!" class="text-decoration-none text-muted">
+                      <p class="fw-bold text-body-tertiary">Dairy, Breed & Eggs</p>
+                    </a>
+                  </div>
+                  <h6 class="text-dark fw-bold">Blueberry Greek Yogurt</h6>
+                  <div>
+                    <p class="text-warning">
+                      <i class="ri-star-fill"></i>
+                      <i class="ri-star-fill"></i>
+                      <i class="ri-star-fill"></i>
+                      <i class="ri-star-fill"></i>
+                      <i class="ri-star-half-fill"></i>
+                      <span class="text-muted small">4.5(189)</span>
+                    </p>
+                  </div>
+                  <div class="d-flex justify-content-between align-items-center mt-3">
+                    <div>
+                      <span class="text-dark">$18</span>
+                      <span class="text-decoration-line-through text-muted">$24</span>
+                    </div>
+                    <div>
+                      <a href="#!" class="btn btn-success btn-sm"><i class="ri-add-line"></i> Add</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col">
+              <div class="card card-product">
+                <div class="card-body">
+                  <div class="text-center position-relative">
+                    <a href="#!"><img src="images/product-img-7.jpg" alt="Grocery Ecommerce Template"
+                        class="mb-3 img-fluid"></a>
+                    <div class="card-product-action">
+                      <a href="#!" class="btn-action" data-bs-toggle="modal" data-bs-target="#quickViewModal">
+                        <i class="ri-eye-line"></i>
+                      </a>
+                      <a href="#!" class="btn-action" data-bs-toggle="tooltip" data-bs-html="true" aria-label="Wishlist"
+                        data-bs-original-title="Wishlist">
+                        <i class="ri-heart-line"></i>
+                      </a>
+                      <a href="#!" class="btn-action" data-bs-toggle="tooltip" data-bs-html="true" aria-label="Compare"
+                        data-bs-original-title="Compare">
+                        <i class="ri-arrow-left-right-line"></i>
+                      </a>
+                    </div>
+                  </div>
+                  <div class="text-small mb-1">
+                    <a href="#!" class="text-decoration-none text-muted">
+                      <p class="fw-bold text-body-tertiary">Dairy, Breed & Eggs</p>
+                    </a>
+                  </div>
+                  <h6 class="text-dark fw-bold">Britannia Cheese Slices</h6>
+                  <div>
+                    <p class="text-warning">
+                      <i class="ri-star-fill"></i>
+                      <i class="ri-star-fill"></i>
+                      <i class="ri-star-fill"></i>
+                      <i class="ri-star-fill"></i>
+                      <i class="ri-star-fill"></i>
+                      <span class="text-muted small">5(345)</span>
+                    </p>
+                  </div>
+                  <div class="d-flex justify-content-between align-items-center mt-3">
+                    <div>
+                      <span class="text-dark">$24</span>
+                    </div>
+                    <div>
+                      <a href="#!" class="btn btn-success btn-sm"><i class="ri-add-line"></i> Add</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col">
+              <div class="card card-product">
+                <div class="card-body">
+                  <div class="text-center position-relative">
+                    <a href="#!"><img src="images/product-img-8.jpg" alt="Grocery Ecommerce Template"
+                        class="mb-3 img-fluid"></a>
+                    <div class="card-product-action">
+                      <a href="#!" class="btn-action" data-bs-toggle="modal" data-bs-target="#quickViewModal">
+                        <i class="ri-eye-line"></i>
+                      </a>
+                      <a href="#!" class="btn-action" data-bs-toggle="tooltip" data-bs-html="true" aria-label="Wishlist"
+                        data-bs-original-title="Wishlist">
+                        <i class="ri-heart-line"></i>
+                      </a>
+                      <a href="#!" class="btn-action" data-bs-toggle="tooltip" data-bs-html="true" aria-label="Compare"
+                        data-bs-original-title="Compare">
+                        <i class="ri-arrow-left-right-line"></i>
+                      </a>
+                    </div>
+                  </div>
+                  <div class="text-small mb-1">
+                    <a href="#!" class="text-decoration-none text-muted">
+                      <p class="fw-bold text-body-tertiary">Instant Food</p>
+                    </a>
+                  </div>
+                  <h6 class="text-dark fw-bold">Kellogg's Original Cereals</h6>
+                  <div>
+                    <p class="text-warning">
+                      <i class="ri-star-fill"></i>
+                      <i class="ri-star-fill"></i>
+                      <i class="ri-star-fill"></i>
+                      <i class="ri-star-fill"></i>
+                      <i class="ri-star-fill"></i>
+                      <span class="text-muted small">4.5(90)</span>
+                    </p>
+                  </div>
+                  <div class="d-flex justify-content-between align-items-center mt-3">
+                    <div>
+                      <span class="text-dark">$32</span>
+                      <span class="text-decoration-line-through text-muted">$35</span>
+                    </div>
+                    <div>
+                      <a href="#!" class="btn btn-success btn-sm"><i class="ri-add-line"></i> Add</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col">
+              <div class="card card-product">
+                <div class="card-body">
+                  <div class="text-center position-relative">
+                    <a href="#!"><img src="images/product-img-9.jpg" alt="Grocery Ecommerce Template"
+                        class="mb-3 img-fluid"></a>
+                    <div class="card-product-action">
+                      <a href="#!" class="btn-action" data-bs-toggle="modal" data-bs-target="#quickViewModal">
+                        <i class="ri-eye-line"></i>
+                      </a>
+                      <a href="#!" class="btn-action" data-bs-toggle="tooltip" data-bs-html="true" aria-label="Wishlist"
+                        data-bs-original-title="Wishlist">
+                        <i class="ri-heart-line"></i>
+                      </a>
+                      <a href="#!" class="btn-action" data-bs-toggle="tooltip" data-bs-html="true" aria-label="Compare"
+                        data-bs-original-title="Compare">
+                        <i class="ri-arrow-left-right-line"></i>
+                      </a>
+                    </div>
+                  </div>
+                  <div class="text-small mb-1">
+                    <a href="#!" class="text-decoration-none text-muted">
+                      <p class="fw-bold text-body-tertiary">Snack & Munchies</p>
+                    </a>
+                  </div>
+                  <h6 class="text-dark fw-bold">Slurrp Millet Chocolate</h6>
+                  <div>
+                    <p class="text-warning">
+                      <i class="ri-star-fill"></i>
+                      <i class="ri-star-fill"></i>
+                      <i class="ri-star-fill"></i>
+                      <i class="ri-star-fill"></i>
+                      <i class="ri-star-half-fill"></i>
+                      <span class="text-muted small">4.5(67)</span>
+                    </p>
+                  </div>
+                  <div class="d-flex justify-content-between align-items-center mt-3">
+                    <div>
+                      <span class="text-dark">$3</span>
+                      <span class="text-decoration-line-through text-muted">$5</span>
+                    </div>
+                    <div>
+                      <a href="#!" class="btn btn-success btn-sm"><i class="ri-add-line"></i> Add</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col">
+              <div class="card card-product">
+                <div class="card-body">
+                  <div class="text-center position-relative">
+                    <a href="#!"><img src="images/product-img-10.jpg" alt="Grocery Ecommerce Template"
+                        class="mb-3 img-fluid"></a>
+                    <div class="card-product-action">
+                      <a href="#!" class="btn-action" data-bs-toggle="modal" data-bs-target="#quickViewModal">
+                        <i class="ri-eye-line"></i>
+                      </a>
+                      <a href="#!" class="btn-action" data-bs-toggle="tooltip" data-bs-html="true" aria-label="Wishlist"
+                        data-bs-original-title="Wishlist">
+                        <i class="ri-heart-line"></i>
+                      </a>
+                      <a href="#!" class="btn-action" data-bs-toggle="tooltip" data-bs-html="true" aria-label="Compare"
+                        data-bs-original-title="Compare">
+                        <i class="ri-arrow-left-right-line"></i>
+                      </a>
+                    </div>
+                  </div>
+                  <div class="text-small mb-1">
+                    <a href="#!" class="text-decoration-none text-muted">
+                      <p class="fw-bold text-body-tertiary">Dairy, Bread & Eggs</p>
+                    </a>
+                  </div>
+                  <h6 class="text-dark fw-bold">Amul Butter - 500 g</h6>
+                  <div>
+                    <p class="text-warning">
+                      <i class="ri-star-fill"></i>
+                      <i class="ri-star-fill"></i>
+                      <i class="ri-star-fill"></i>
+                      <i class="ri-star-half-fill"></i>
+                      <i class="ri-star-line"></i>
+                      <span class="text-muted small">3.5(89)</span>
+                    </p>
+                  </div>
+                  <div class="d-flex justify-content-between align-items-center mt-3">
+                    <div>
+                      <span class="text-dark">$18</span>
+                      <span class="text-decoration-line-through text-muted">$24</span>
+                    </div>
+                    <div>
+                      <a href="#!" class="btn btn-success btn-sm"><i class="ri-add-line"></i> Add</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    </div>
+    </div>
+    </div>
+  </section>
+
+  <!-- best selles -->
+   <section class="best-selles py-4">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-12 mb-6">
+          <h3 class="mb-0">Daily Best Sells</h3>
+        </div>
+      </div>
+      <div class="table-responsive-lg pb-6">
+        <div class="row row-cols-lg-4 row-cols-1 row-cols-md-2 g-4 flex-nowrap">
+          <div class="col py-3">
+            <div class="pt-8 px-6 px-xl-8 rounded" style="background: url(./images/banner-deal.jpg) no-repeat; background-size: cover; height: 470px">
+              <div class="p-4">
+                <h3 class="fw-bold text-white">100% Organic Coffee Beans.</h3>
+                <p class="text-white">Get the best deal before <br> close.</p>
+                <a href="javascript:void(0)" class="btn btn-success">Shop Now <i class="ri-arrow-right-line"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="col py-3">
+            <div class="card card-product">
+              <div class="card-body">
+                <div class="text-center position-relative">
+                  <img src="images/product-img-11.jpg" alt="Grocery Ecommerce Template" class="mb-3 img-fluid">
+                  <div class="card-product-action">
+                      <a href="#!" class="btn-action" data-bs-toggle="modal" data-bs-target="#quickViewModal">
+                        <i class="ri-eye-line"></i>
+                      </a>
+                      <a href="#!" class="btn-action" data-bs-toggle="tooltip" data-bs-html="true" aria-label="Wishlist"
+                        data-bs-original-title="Wishlist">
+                        <i class="ri-heart-line"></i>
+                      </a>
+                      <a href="#!" class="btn-action" data-bs-toggle="tooltip" data-bs-html="true" aria-label="Compare"
+                        data-bs-original-title="Compare">
+                        <i class="ri-arrow-left-right-line"></i>
+                      </a>
+                    </div>
+                </div>
+                <div class="text-small mb-1">
+                  <a href="#!" class="text-decoration-none text-muted">
+                    <p class="text-body-tertiary fw-bold">Tea, Coffee & Drinks</p>
+                  </a>
+                  <h6>
+                    <a href="javscript:void(0)" class="text-decoration-none text-dark">Roast Ground Coffee</a>
+                  </h6>
+                </div>
+                <div class="d-flex justify-content-between mt-3">
+                  <div>
+                    <span class="text-dark">$13</span>
+                    <span class="text-decoration-line-through text-muted">$18</span>
+                  </div>
+                  <div>
+                    <p class="text-warning">
+                      <i class="ri-star-fill"></i>
+                      <i class="ri-star-fill"></i>
+                      <i class="ri-star-fill"></i>
+                      <i class="ri-star-fill"></i>
+                      <i class="ri-star-half-fill"></i>
+                      <span class="text-muted small">4.5(89)</span>
+                    </p>
+                  </div>
+                </div>
+                <div class="d-grid mt-2">
+                  <a href="#!" class="btn btn-success"><i class="ri-add-line"></i> Add To Cart</a>
+                </div>
+                <div class="d-flex justify-content-start text-center mt-3">
+                  <div class="deals-countdown w-100" data-countdown="2028/10/10 00:00:00">
+                    <span class="countdown-section">
+                      <span class="countdown-amount">1250</span>
+                      <span class="countdown-period">Days</span>
+                    </span>
+                    <span class="countdown-section">
+                      <span class="countdown-amount">12</span>
+                      <span class="countdown-period">Hours</span>
+                    </span>
+                    <span class="countdown-section">
+                      <span class="countdown-amount">23</span>
+                      <span class="countdown-period">Mins</span>
+                    </span>
+                    <span class="countdown-section">
+                      <span class="countdown-amount">59</span>
+                      <span class="countdown-period">Sec</span>
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col py-3">
+                        <div class="card card-product">
+              <div class="card-body">
+                <div class="text-center position-relative">
+                  <img src="images/product-img-12.jpg" alt="Grocery Ecommerce Template" class="mb-3 img-fluid">
+                  <div class="card-product-action">
+                      <a href="#!" class="btn-action" data-bs-toggle="modal" data-bs-target="#quickViewModal">
+                        <i class="ri-eye-line"></i>
+                      </a>
+                      <a href="#!" class="btn-action" data-bs-toggle="tooltip" data-bs-html="true" aria-label="Wishlist"
+                        data-bs-original-title="Wishlist">
+                        <i class="ri-heart-line"></i>
+                      </a>
+                      <a href="#!" class="btn-action" data-bs-toggle="tooltip" data-bs-html="true" aria-label="Compare"
+                        data-bs-original-title="Compare">
+                        <i class="ri-arrow-left-right-line"></i>
+                      </a>
+                    </div>
+                </div>
+                <div class="text-small mb-1">
+                  <a href="#!" class="text-decoration-none text-muted">
+                    <p class="text-body-tertiary fw-bold">Fruits & Vegetables</p>
+                  </a>
+                  <h6>
+                    <a href="javscript:void(0)" class="text-decoration-none text-dark">Crushed Tomatoes</a>
+                  </h6>
+                </div>
+                <div class="d-flex justify-content-between mt-3">
+                  <div>
+                    <span class="text-dark">$13</span>
+                    <span class="text-decoration-line-through text-muted">$18</span>
+                  </div>
+                  <div>
+                    <p class="text-warning">
+                      <i class="ri-star-fill"></i>
+                      <i class="ri-star-fill"></i>
+                      <i class="ri-star-fill"></i>
+                      <i class="ri-star-fill"></i>
+                      <i class="ri-star-half-fill"></i>
+                      <span class="text-muted small">4.5(89)</span>
+                    </p>
+                  </div>
+                </div>
+                <div class="d-grid mt-2">
+                  <a href="#!" class="btn btn-success"><i class="ri-add-line"></i> Add To Cart</a>
+                </div>
+                <div class="d-flex justify-content-start text-center mt-3">
+                  <div class="deals-countdown w-100" data-countdown="2028/10/10 00:00:00">
+                    <span class="countdown-section">
+                      <span class="countdown-amount">1310</span>
+                      <span class="countdown-period">Days</span>
+                    </span>
+                    <span class="countdown-section">
+                      <span class="countdown-amount">12</span>
+                      <span class="countdown-period">Hours</span>
+                    </span>
+                    <span class="countdown-section">
+                      <span class="countdown-amount">23</span>
+                      <span class="countdown-period">Mins</span>
+                    </span>
+                    <span class="countdown-section">
+                      <span class="countdown-amount">59</span>
+                      <span class="countdown-period">Sec</span>
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col py-3">
+                        <div class="card card-product">
+              <div class="card-body">
+                <div class="text-center position-relative">
+                  <img src="images/product-img-13.jpg" alt="Grocery Ecommerce Template" class="mb-3 img-fluid">
+                  <div class="card-product-action">
+                      <a href="#!" class="btn-action" data-bs-toggle="modal" data-bs-target="#quickViewModal">
+                        <i class="ri-eye-line"></i>
+                      </a>
+                      <a href="#!" class="btn-action" data-bs-toggle="tooltip" data-bs-html="true" aria-label="Wishlist"
+                        data-bs-original-title="Wishlist">
+                        <i class="ri-heart-line"></i>
+                      </a>
+                      <a href="#!" class="btn-action" data-bs-toggle="tooltip" data-bs-html="true" aria-label="Compare"
+                        data-bs-original-title="Compare">
+                        <i class="ri-arrow-left-right-line"></i>
+                      </a>
+                    </div>
+                </div>
+                <div class="text-small mb-1">
+                  <a href="#!" class="text-decoration-none text-muted">
+                    <p class="text-body-tertiary fw-bold">Fruits & Vegetables</p>
+                  </a>
+                  <h6>
+                    <a href="javscript:void(0)" class="text-decoration-none text-dark">Golden Pineapple</a>
+                  </h6>
+                </div>
+                <div class="d-flex justify-content-between mt-3">
+                  <div>
+                    <span class="text-dark">$13</span>
+                    <span class="text-decoration-line-through text-muted">$18</span>
+                  </div>
+                  <div>
+                    <p class="text-warning">
+                      <i class="ri-star-fill"></i>
+                      <i class="ri-star-fill"></i>
+                      <i class="ri-star-fill"></i>
+                      <i class="ri-star-fill"></i>
+                      <i class="ri-star-half-fill"></i>
+                      <span class="text-muted small">4.5(89)</span>
+                    </p>
+                  </div>
+                </div>
+                <div class="d-grid mt-2">
+                  <a href="#!" class="btn btn-success"><i class="ri-add-line"></i> Add To Cart</a>
+                </div>
+                <div class="d-flex justify-content-start text-center mt-3">
+                  <div class="deals-countdown w-100" data-countdown="2028/10/10 00:00:00">
+                    <span class="countdown-section">
+                      <span class="countdown-amount">1282</span>
+                      <span class="countdown-period">Days</span>
+                    </span>
+                    <span class="countdown-section">
+                      <span class="countdown-amount">12</span>
+                      <span class="countdown-period">Hours</span>
+                    </span>
+                    <span class="countdown-section">
+                      <span class="countdown-amount">24</span>
+                      <span class="countdown-period">Mins</span>
+                    </span>
+                    <span class="countdown-section">
+                      <span class="countdown-amount">59</span>
+                      <span class="countdown-period">Sec</span>
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+   </section>
+
+   <section class="my-lg-14 my-8 py-5">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-6 col-lg-3">
+          <div class="mb-8 mb-xl-0">
+            <div class="mb-6">
+              <img src="images/clock.svg" alt>
+            </div>
+            <h5 class="mb-3 p-2">10 minute grocery now</h5>
+            <p class="text-body-tertiary fw-bold">Get your order delivered to your doorstep at the earliest from FreshCart pickup stores near you.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="mb-8 mb-xl-0">
+            <div class="mb-6">
+              <img src="images/gift.svg" alt>
+            </div>
+            <h5 class="mb-3 p-2">Best Prices & Offers</h5>
+            <p class="text-body-tertiary fw-bold">Cheaper prices than your local supermarket, great cashback offers to top it off. Get best pricess & offers.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="mb-8 mb-xl-0">
+            <div class="mb-6">
+              <img src="images/package.svg" alt>
+            </div>
+            <h5 class="mb-3 p-2">Wide Assortment</h5>
+            <p class="text-body-tertiary fw-bold">Choose from 5000+ products across food, personal care, household, bakery, veg and non-veg & other categories.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="mb-8 mb-xl-0">
+            <div class="mb-6">
+              <img src="images/refresh-cw.svg" alt>
+            </div>
+            <h5 class="mb-3 p-2">Easy Returns</h5>
+            <p class="text-body-tertiary fw-bold">Not satisfied with a product? Return it at the doorstep & get a refund within hours. No questions asked <span class="text-success fw-bold">policy</span> .</p>
+          </div>
+        </div>
+      </div>
+    </div>
+   </section>
+
+   <footer class="footer py-5 bg-light border-top">
+    <div class="container">
+      <style>
+        .hover-text-success:hover {
+          color: #198754 !important; /* Bootstrap's text-success color */
+        }
+      </style>
+      
+      <div class="row g-4">
+        <div class="col-12 col-lg-4">
+          <h6 class="mb-4">Categories</h6>
+          <div class="row">
+            <div class="col-6">
+              <ul class="nav flex-column small">
+                <li class="nav-item mb-2">
+                  <a href="#" class="nav-link text-muted p-0 fw-bold text-body-tertiary hover-text-success">Vegetables & Fruits</a>
+                </li>
+                <li class="nav-item mb-2">
+                  <a href="#" class="nav-link text-muted p-0 fw-bold text-body-tertiary hover-text-success">Breakfast & instant food</a>
+                </li>
+                <li class="nav-item mb-2">
+                  <a href="#" class="nav-link text-muted p-0 fw-bold text-body-tertiary hover-text-success">Bakery & Biscuits</a>
+                </li>
+                <li class="nav-item mb-2">
+                  <a href="#" class="nav-link text-muted p-0 fw-bold text-body-tertiary hover-text-success">Atta, rice & dal</a>
+                </li>
+                <li class="nav-item mb-2">
+                  <a href="#" class="nav-link text-muted p-0 fw-bold text-body-tertiary hover-text-success">Sauces & spreads</a>
+                </li>
+                <li class="nav-item mb-2">
+                  <a href="#" class="nav-link text-muted p-0 fw-bold text-body-tertiary hover-text-success">Organic & gourmet</a>
+                </li>
+                <li class="nav-item mb-2">
+                  <a href="#" class="nav-link text-muted p-0 fw-bold text-body-tertiary hover-text-success">Baby care</a>
+                </li>
+                <li class="nav-item mb-2">
+                  <a href="#" class="nav-link text-muted p-0 fw-bold text-body-tertiary hover-text-success">Cleaning essentials</a>
+                </li>
+                <li class="nav-item mb-2">
+                  <a href="#" class="nav-link text-muted p-0 fw-bold text-body-tertiary hover-text-success">Personal care</a>
+                </li>
+              </ul>
+            </div>
+            <div class="col-6">
+              <ul class="nav flex-column small">
+                <li class="nav-item mb-2">
+                  <a href="#" class="nav-link text-muted p-0 fw-bold text-body-tertiary hover-text-success">Dairy, bread & eggs</a>
+                </li>
+                <li class="nav-item mb-2">
+                  <a href="#" class="nav-link text-muted p-0 fw-bold text-body-tertiary hover-text-success">Cold drinks & juices</a>
+                </li>
+                <li class="nav-item mb-2">
+                  <a href="#" class="nav-link text-muted p-0 fw-bold text-body-tertiary hover-text-success">Tea, coffee & drinks</a>
+                </li>
+                <li class="nav-item mb-2">
+                  <a href="#" class="nav-link text-muted p-0 fw-bold text-body-tertiary hover-text-success">Masala, oil & more</a>
+                </li>
+                <li class="nav-item mb-2">
+                  <a href="#" class="nav-link text-muted p-0 fw-bold text-body-tertiary hover-text-success">Chicken, meat & fish</a>
+                </li>
+                <li class="nav-item mb-2">
+                  <a href="#" class="nav-link text-muted p-0 fw-bold text-body-tertiary hover-text-success">Paan corner</a>
+                </li>
+                <li class="nav-item mb-2">
+                  <a href="#" class="nav-link text-muted p-0 fw-bold text-body-tertiary hover-text-success">Pharma & wellness</a>
+                </li>
+                <li class="nav-item mb-2">
+                  <a href="#" class="nav-link text-muted p-0 fw-bold text-body-tertiary hover-text-success">Home & office</a>
+                </li>
+                <li class="nav-item mb-2">
+                  <a href="#" class="nav-link text-muted p-0 fw-bold text-body-tertiary hover-text-success">Pet care</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-12 col-lg-8">
+          <div class="row g-4">
+            <div class="col-6 col-sm-6 col-md-3">
+              <h6 class="mb-4">Get to know us</h6>
+              <ul class="nav flex-column small">
+                <li class="nav-item mb-2">
+                  <a href="#" class="nav-link text-muted p-0 fw-bold text-body-tertiary hover-text-success">Company</a>
+                </li>
+                <li class="nav-item mb-2">
+                  <a href="#" class="nav-link text-muted p-0 fw-bold text-body-tertiary hover-text-success">About</a>
+                </li>
+                <li class="nav-item mb-2">
+                  <a href="#" class="nav-link text-muted p-0 fw-bold text-body-tertiary hover-text-success">Blog</a>
+                </li>
+                <li class="nav-item mb-2">
+                  <a href="#" class="nav-link text-muted p-0 fw-bold text-body-tertiary hover-text-success">Help Center</a>
+                </li>
+                <li class="nav-item mb-2">
+                  <a href="#" class="nav-link text-muted p-0 fw-bold text-body-tertiary hover-text-success">Our Value</a>
+                </li>
+              </ul>
+            </div>
+            <div class="col-6 col-sm-6 col-md-3">
+              <h6 class="mb-4">For Consumers</h6>
+              <ul class="nav flex-column small">
+                <li class="nav-item mb-2">
+                  <a href="#" class="nav-link text-muted p-0 fw-bold text-body-tertiary hover-text-success">Payments</a>
+                </li>
+                <li class="nav-item mb-2">
+                  <a href="#" class="nav-link text-muted p-0 fw-bold text-body-tertiary hover-text-success">Shipping</a>
+                </li>
+                <li class="nav-item mb-2">
+                  <a href="#" class="nav-link text-muted p-0 fw-bold text-body-tertiary hover-text-success">Product Returns</a>
+                </li>
+                <li class="nav-item mb-2">
+                  <a href="#" class="nav-link text-muted p-0 fw-bold text-body-tertiary hover-text-success">FAQ</a>
+                </li>
+                <li class="nav-item mb-2">
+                  <a href="#" class="nav-link text-muted p-0 fw-bold text-body-tertiary hover-text-success">Shop Checkout</a>
+                </li>
+              </ul>
+            </div>
+            <div class="col-6 col-sm-6 col-md-3">
+              <h6 class="mb-4">Become a Shopper</h6>
+              <ul class="nav flex-column small">
+                <li class="nav-item mb-2">
+                  <a href="#" class="nav-link text-muted p-0 fw-bold text-body-tertiary hover-text-success">Shopper Opportunities</a>
+                </li>
+                <li class="nav-item mb-2">
+                  <a href="#" class="nav-link text-muted p-0 fw-bold text-body-tertiary hover-text-success">Become a Shopper</a>
+                </li>
+                <li class="nav-item mb-2">
+                  <a href="#" class="nav-link text-muted p-0 fw-bold text-body-tertiary hover-text-success">Earnings</a>
+                </li>
+                <li class="nav-item mb-2">
+                  <a href="#" class="nav-link text-muted p-0 fw-bold text-body-tertiary hover-text-success">Ideas & Guides</a>
+                </li>
+                <li class="nav-item mb-2">
+                  <a href="#" class="nav-link text-muted p-0 fw-bold text-body-tertiary hover-text-success">New Retailers</a>
+                </li>
+              </ul>
+            </div>
+            <div class="col-6 col-sm-6 col-md-3">
+              <h6 class="mb-4">Freshcart programs</h6>
+              <ul class="nav flex-column small">
+                <li class="nav-item mb-2">
+                  <a href="#" class="nav-link text-muted p-0 fw-bold text-body-tertiary hover-text-success">Freshcart programs</a>
+                </li>
+                <li class="nav-item mb-2">
+                  <a href="#" class="nav-link text-muted p-0 fw-bold text-body-tertiary hover-text-success">Gift Cards</a>
+                </li>
+                <li class="nav-item mb-2">
+                  <a href="#" class="nav-link text-muted p-0 fw-bold text-body-tertiary hover-text-success">Promos & Coupons</a>
+                </li>
+                <li class="nav-item mb-2">
+                  <a href="#" class="nav-link text-muted p-0 fw-bold text-body-tertiary hover-text-success">Freshcart Ads</a>
+                </li>
+                <li class="nav-item mb-2">
+                  <a href="#" class="nav-link text-muted p-0 fw-bold text-body-tertiary hover-text-success">Careers</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="border-top py-4">
+        <div class="row align-items-center">
+          <div class="col-lg-5 text-lg-start text-center mb-2 mb-lg-0">
+            <ul class="list-inline mb-0">
+              <li class="list-inline-item text-dark">Payment Partners</li>
+              <li class="list-inline-item">
+                <a href="javascript:void(0)">
+                  <img src="./images/amazonpay.svg" alt>
+                </a>
+              </li>
+              <li class="list-inline-item">
+                <a href="javascript:void(0)">
+                  <img src="./images/american-express.svg" alt>
+                </a>
+              </li>
+              <li class="list-inline-item">
+                <a href="javascript:void(0)">
+                  <img src="./images/mastercard.svg" alt>
+                </a>
+              </li>
+              <li class="list-inline-item">
+                <a href="javascript:void(0)">
+                  <img src="./images/paypal.svg" alt>
+                </a>
+              </li>
+              <li class="list-inline-item">
+                <a href="javascript:void(0)">
+                  <img src="./images/visa.svg" alt>
+                </a>
+              </li>
+            </ul>
+          </div>
+          <div class="col-lg-7 mt-4 mt-md-0">
+            <ul class="list-inline mb-0 text-lg-end text-center">
+              <li class="list-inline-item mb-2 mb-md-0 text-dark">Get deliveries with FreshCart</li>
+              <li class="list-inline-item ms-3">
+                <a href="javascript:void(0)">
+                  <img src="./images/appstore-btn.svg" alt style="width: 140px">
+                </a>
+              </li>
+              <li class="list-inline-item ms-3">
+                <a href="javascript:void(0)">
+                  <img src="./images/googleplay-btn.svg" alt style="width: 140px">
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="border-top py-4">
+        <div class="row align-items-center">
+          <div class="col-md-6">
+            <span class="small text-muted">
+              © 2022
+              <span id="copyright">
+                - 2025
+              </span>
+              FreshCart eCommerce HTML Template. All rights reserved. Powered by
+              <a href="https://codescandy.com/" class="text-success">Codescandy</a>.
+            </span>
+          </div>
+          <div class="col-md-6">
+            <ul class="list-inline text-md-end mb-0 small mt-3 mt-md-0">
+              <li class="list-inline-item text-muted">Follow us on</li>
+              <li class="list-inline-item me-1">
+                <a href="javascript:void(0)" class="btn btn-xs btn-social btn-icon border rounded">
+                  <i class="ri-facebook-circle-fill"></i>
+                </a>
+              </li>
+              <li class="list-inline-item me-1">
+                <a href="javascript:void(0)" class="btn btn-xs btn-social btn-icon border rounded">
+                  <i class="ri-twitter-fill"></i>
+                </a>
+              </li>
+              <li class="list-inline-item">
+                <a href="javascript:void(0)" class="btn btn-xs btn-social btn-icon border rounded">
+                  <i class="ri-instagram-fill"></i>
+                </a>
+              </li>
+            </ul>
+          </div>          
+        </div>
+      </div>
+    </div>
+  </footer>
+  
+
+
+
+  <!-- Scripts -->
+  <script src="js/jquery.min.js"></script>
+  <script src="js/slick.min.js"></script>
+  <script src="js/bootstrap.min.js"></script>
+  <script>
+    $(document).ready(function () {
+      const $slider = $('.category-slider');
+
+      $slider.slick({
+        slidesToShow: 6,
+        slidesToScroll: 1,
+        autoplay: true,
+        autoplaySpeed: 2000,
+        arrows: false,
+        dots: false,
+        responsive: [
+          {
+            breakpoint: 992,
+            settings: {
+              slidesToShow: 2
+            }
+          },
+          {
+            breakpoint: 576,
+            settings: {
+              slidesToShow: 1
+            }
+          }
+        ]
+      });
+
+      // Custom buttons
+      $('#prevArrow').on('click', function () {
+        $slider.slick('slickPrev');
+      });
+
+      $('#nextArrow').on('click', function () {
+        $slider.slick('slickNext');
+      });
+    });
+
+    // countdown
+    function initializeCountdowns() {
+    const countdownElements = document.querySelectorAll('.deals-countdown');
+
+    countdownElements.forEach(countdown => {
+      const targetDateStr = countdown.getAttribute('data-countdown');
+      const targetDate = new Date(targetDateStr);
+
+      function updateCountdown() {
+        const now = new Date();
+        const distance = targetDate - now;
+
+        if (distance <= 0) {
+          countdown.innerHTML = `
+            <span class="countdown-section">
+              <span class="countdown-amount">0</span>
+              <span class="countdown-period">Days</span>
+            </span>
+            <span class="countdown-section">
+              <span class="countdown-amount">0</span>
+              <span class="countdown-period">Hours</span>
+            </span>
+            <span class="countdown-section">
+              <span class="countdown-amount">0</span>
+              <span class="countdown-period">Mins</span>
+            </span>
+            <span class="countdown-section">
+              <span class="countdown-amount">0</span>
+              <span class="countdown-period">Sec</span>
+            </span>`;
+          return;
+        }
+
+        const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+        const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+        const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+        countdown.innerHTML = `
+          <span class="countdown-section">
+            <span class="countdown-amount">${days}</span>
+            <span class="countdown-period">Days</span>
+          </span>
+          <span class="countdown-section">
+            <span class="countdown-amount">${hours}</span>
+            <span class="countdown-period">Hours</span>
+          </span>
+          <span class="countdown-section">
+            <span class="countdown-amount">${minutes}</span>
+            <span class="countdown-period">Mins</span>
+          </span>
+          <span class="countdown-section">
+            <span class="countdown-amount">${seconds}</span>
+            <span class="countdown-period">Sec</span>
+          </span>`;
+      }
+
+      updateCountdown();
+      setInterval(updateCountdown, 1000);
+    });
+  }
+
+  document.addEventListener("DOMContentLoaded", initializeCountdowns);
+
+
+  </script>
+
+</body>
+
+</html>

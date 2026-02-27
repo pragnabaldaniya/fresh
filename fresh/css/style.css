@@ -1,0 +1,172 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+a{
+    text-decoration: none;
+    display: inline-block;
+}
+.section {
+background-color: #f8f9fa;
+}
+.section .input-group-text {
+        border-left: none;
+        cursor: pointer;
+}
+.hero-banner {
+    background: url('../images/bg-1.jpg') center center/cover no-repeat;
+    /* background: url('..images/bg-2.jpg') center center/ cover no-repeat; */
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+    position: relative;
+    color: white;
+    border-radius: 0.5rem;
+  }
+
+  .hero-content {
+    position: relative;
+    z-index: 1;
+  }
+
+  .hero-title {
+    font-size: 2.5rem;
+    font-weight: 700;
+  }
+
+  .hero-subtitle {
+    font-size: 1.2rem;
+    margin-bottom: 1.5rem;
+  }
+
+  @media (max-width: 768px) {
+    .hero-title {
+      font-size: 2rem;
+    }
+  }
+.card-body img{
+  display: inline-block;
+}
+.card-body {
+  /* border: 2px solid transparent; */
+  border-radius: 0.5rem;
+  transition: border-color 0.3s ease;
+}
+
+.card-product:hover {
+  border-color: #28a745; /* Bootstrap's success green */
+}
+
+
+.py-10 {
+  padding-bottom: 3rem;
+  padding-top: 3rem;
+}
+.px-8 {
+  padding-left: 2rem;
+  padding-right: 2rem;
+}
+#popular-products .card {
+  border: none;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+#popular-products .card-img-top {
+  border-radius: 10px 10px 0 0;
+  object-fit: cover;
+  height: 200px;
+}
+
+#popular-products .card-body {
+  text-align: center;
+}
+
+#popular-products .btn-primary {
+  width: 100%;
+  border-radius: 5px;
+}
+
+/* countdown */
+
+.deals-countdown {
+  display: flex;
+  gap: 10px;
+  justify-content: start;
+}
+
+.countdown-section {
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 10px;
+  min-width: 50px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: sans-serif;
+}
+
+.countdown-amount {
+  font-size: 0.80rem;
+  font-weight: 600;
+  line-height: 1;
+  margin-bottom: 4px;
+}
+
+.countdown-period {
+  font-size: 0.75rem;
+  color: #444;
+}
+
+  .footer .btn-icon {
+    color: #6c757d; /* default muted text */
+    border-color: #dee2e6; /* light border */
+    transition: all 0.3s ease;
+  }
+
+  .footer .btn-icon:hover {
+    color: #198754 !important; /* Bootstrap "success" green */
+    border-color: #198754 !important;
+    background-color: rgba(25, 135, 84, 0.1); /* optional soft green background */
+  }
+  .hover-text-success:hover {
+    color: #198754 !important;
+  }
+
+  .card-product {
+  position: relative;
+  overflow: hidden;
+}
+
+.card-product-action {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) scale(0);
+  display: flex;
+  gap: 10px;
+  transition: all 0.3s ease;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 6px 10px;
+  border-radius: 30px;
+  z-index: 2;
+}
+
+.card-product:hover .card-product-action {
+  transform: translate(-50%, -50%) scale(1);
+}
+
+.btn-action {
+  background: #fff;
+  border-radius: 50%;
+  padding: 6px;
+  transition: background 0.3s ease;
+  color: #28a745;
+}
+
+.btn-action:hover {
+  background: #28a745;
+  color: #fff;
+}
